@@ -1,4 +1,4 @@
-%global commit0 aac7ccaa4d1dea4543453b96f7d6fc47066a57ff
+%global commit0 9a5261d871451f9b5183c93483cbd68ed916b1e9
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 %global fontname google-noto-emoji
@@ -11,8 +11,8 @@
 
 
 Name:           %{fontname}-fonts
-Version:        20200916
-Release:        4%{?dist}
+Version:        20211102
+Release:        1%{?dist}
 Summary:        Google “Noto Emoji” Black-and-White emoji font
 
 # In noto-emoji-fonts source
@@ -112,6 +112,10 @@ install -m 0644 -p %{SOURCE3} %{buildroot}%{_datadir}/appdata
 
 
 %changelog
+* Tue Nov  1 2022 Peng Wu <pwu@redhat.com> - 20211102-1
+- Update to v2.034
+- Resolves: #2118299
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 20200916-4
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
